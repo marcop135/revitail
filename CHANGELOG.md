@@ -7,6 +7,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Update Vite to 8.4.1, Playwright to 1.65.2, and the dependency and release workflow actions.
+
 ### Security
 
 - Fix development-tool advisories in cross-spawn, glob, minimatch, and Zod ([#325](https://github.com/marcop135/revitail/issues/325)).
