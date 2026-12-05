@@ -5,6 +5,16 @@
 - **Length:** Keep each bullet on one line, max 120 characters (link URLs do not count toward the cap, only the visible text does).
 - **Links:** Add inline markdown links for related PRs, docs, and external references when they help the reader.
 
+## [1.15.3] - 2026-12-05
+
+### Changed
+
+- Update Vite to 8.4.1, Playwright to 1.65.2, and the dependency and release workflow actions.
+
+### Security
+
+- Fix development-tool advisories in cross-spawn, glob, minimatch, and Zod ([#325](https://github.com/marcop135/revitail/issues/325)).
+
 ## [1.15.2] - 2026-12-04
 
 ### Changed
