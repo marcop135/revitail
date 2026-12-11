@@ -13,7 +13,7 @@ Start fresh. Revitalize your next React project.
 
 ## Quick start
 
-Needs Node.js 22 (pinned in `.nvmrc`).
+Use Node.js 24.21.0.
 
 ```bash
 git clone https://github.com/marcop135/revitail.git my-app
@@ -28,7 +28,7 @@ npm run dev
 | Build           | Vite, React, Tailwind CSS, `@vitejs/plugin-react`, `@tailwindcss/vite`   |
 | Lint and format | ESLint, Stylelint, HTMLHint, Prettier with `prettier-plugin-tailwindcss` |
 | Test            | Vitest, Testing Library, jsdom, `@vitest/coverage-v8`                    |
-| Automation      | Husky, lint-staged, Node.js 22 pinned in `.nvmrc`                        |
+| Automation      | Husky, lint-staged, Node.js 24                                           |
 
 ## From save to release
 
@@ -36,7 +36,7 @@ Every check runs as early as it can, and CI runs them all again before a merge.
 
 1. While you type (`npm run dev`): vite-plugin-eslint2 and vite-plugin-stylelint report problems in the terminal as you save.
 2. On commit (Husky + lint-staged): the pre-commit hook runs `eslint --fix`, `stylelint --fix` and `prettier --write` on staged files only.
-3. On pull request (GitHub Actions, Node 22): CI runs `npm run release:check`, the same command you can run locally: lint, format check, tests, build and production audit.
+3. On pull request (GitHub Actions, Node 22 and 24): CI runs `npm run release:check`, the same command you can run locally: lint, format check, tests, build and production audit.
 4. On tag (`release.yml`): a `vX.Y.Z` tag re-runs the gates and publishes a GitHub Release with notes taken from `CHANGELOG.md`.
 
 ## Scripts

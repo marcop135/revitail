@@ -10,7 +10,7 @@ See [README.md](./README.md#quick-start) for the Quick start path.
 
 ## Prerequisites
 
-- Node.js v22+ (pinned in `.nvmrc`; `nvm use`).
+- Node.js 24.21.0.
 - npm (bundled with Node).
 
 ## Workflow

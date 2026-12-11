@@ -5,11 +5,12 @@
 - **Length:** Keep each bullet on one line, max 120 characters (link URLs do not count toward the cap, only the visible text does).
 - **Links:** Add inline markdown links for related PRs, docs, and external references when they help the reader.
 
-## [Unreleased]
+## [1.15.4] - 2026-12-11
 
 ### Changed
 
 - Other copy: remove the dead dotfiles playbook link and replace the Cursor CLI section with Grok Build.
+- Use the local Node default and build releases on Node 24.21.0 while retaining Node 22 CI coverage.
 
 ## [1.15.3] - 2026-12-05
 
