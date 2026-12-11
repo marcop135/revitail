@@ -51,7 +51,6 @@ vite.config.js  build config
 | `.lintstagedrc.js`    | Pre-commit checks                                     |
 | `jsconfig.json`       | `@/` alias for editors                                |
 | `.env.example`        | Copy to `.env.local`, `VITE_*` vars                   |
-| `.nvmrc`              | Node version                                          |
 
 ## Build output
 

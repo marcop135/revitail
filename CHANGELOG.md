@@ -10,6 +10,7 @@
 ### Changed
 
 - Other copy: remove the dead dotfiles playbook link and replace the Cursor CLI section with Grok Build.
+- Use the local Node default and build releases on Node 24.21.0 while retaining Node 22 CI coverage.
 
 ## [1.15.3] - 2026-12-05
 
