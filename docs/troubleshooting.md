@@ -2,7 +2,7 @@
 
 | Symptom                                                             | Cause and fix                                                                                                                             |
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm install` or `npm run dev` fails with an engine or syntax error | Node is too old. Vite 8 needs Node 22.22.2 or later: `nvm install 22 && nvm use`.                                                         |
+| `npm install` or `npm run dev` fails with an engine or syntax error | Use Node.js 24.21.0.                                                                                                                      |
 | The dev server opens on `5174`, not `5173`                          | Port 5173 is taken. Vite moves to the next free port and prints it; stop the other process to get 5173 back.                              |
 | The pre-commit hook does not run                                    | Husky installs on `npm install` (`prepare` script) and needs a Git repo. Run `git init` before `npm install`, or run `npm install` again. |
 | A commit is rejected                                                | lint-staged found an error it cannot fix. Fix what it prints and commit again; `npm run lint` shows the same errors.                      |

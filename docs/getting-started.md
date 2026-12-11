@@ -2,7 +2,7 @@
 
 ## Install
 
-Requires Node.js 22 (`nvm use` reads `.nvmrc`).
+Use Node.js 24.21.0.
 
 ```bash
 git clone https://github.com/marcop135/revitail.git my-app

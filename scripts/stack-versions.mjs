@@ -11,7 +11,7 @@ function readJson(file) {
  * page shows what `npm install` resolves, not the semver range. Falls back to
  * the range without its operator when the lockfile has no entry.
  *
- * @returns {Record<string, string>} Package name to version, plus `node` from .nvmrc.
+ * @returns {Record<string, string>} Package name to version, plus the active Node version.
  */
 export function stackVersions() {
   const pkg = readJson('package.json');
@@ -25,6 +25,6 @@ export function stackVersions() {
       range.replace(/^[^\d]*/u, '');
   }
 
-  versions.node = readFileSync(new URL('.nvmrc', ROOT), 'utf8').trim();
+  versions.node = process.versions.node;
   return versions;
 }

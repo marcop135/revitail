@@ -49,7 +49,7 @@ const GROUPS = [
     items: [
       { name: 'Husky', pkg: 'husky', role: 'Git hooks' },
       { name: 'lint-staged', pkg: 'lint-staged', role: 'Staged files only' },
-      { name: 'Node.js', pkg: 'node', role: 'Pinned in .nvmrc' },
+      { name: 'Node.js', pkg: 'node', role: 'Build runtime' },
     ],
   },
 ];

@@ -22,7 +22,7 @@ const STEPS = [
   },
   {
     when: 'On pull request',
-    where: 'GitHub Actions, Node 22',
+    where: 'GitHub Actions, Node 22 and 24',
     title: 'CI runs every gate',
     body: 'npm run release:check is the one command CI runs, and the same one you can run locally.',
     checks: ['lint', 'format:check', 'test:ci', 'build', 'audit:prod'],

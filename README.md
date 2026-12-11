@@ -15,7 +15,7 @@
 [![Release](https://img.shields.io/github/v/release/marcop135/revitail)](https://github.com/marcop135/revitail/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/marcop135/revitail/develop)](https://github.com/marcop135/revitail/commits/develop)
-[![Node](https://img.shields.io/badge/node-22-339933?logo=nodedotjs&logoColor=white)](./.nvmrc)
+[![Node](https://img.shields.io/badge/node-24-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![React](https://img.shields.io/github/package-json/dependency-version/marcop135/revitail/react?logo=react&label=react)](https://react.dev/)
 [![Vite](https://img.shields.io/github/package-json/dependency-version/marcop135/revitail/dev/vite?logo=vite&label=vite)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/github/package-json/dependency-version/marcop135/revitail/dev/tailwindcss?logo=tailwindcss&label=tailwindcss)](https://tailwindcss.com/)
@@ -40,7 +40,7 @@ Start fresh. Revitalize your next React project.
 
 ## Quick start
 
-You need Node.js 22+.
+Use Node.js 24.21.0 for development.
 
 ```bash
 git clone https://github.com/marcop135/revitail.git my-app
