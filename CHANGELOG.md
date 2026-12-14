@@ -13,6 +13,7 @@
 
 ### Changed
 
+- Update Vite to 8.4.3 and its ESLint and Stylelint plugins to 5.3.2 and 6.4.1.
 - Move the quick start above the feature list and use `npm ci` for reproducible installs.
 - Show how to run Grok Build and Cursor from the project root.
 
