@@ -26,6 +26,19 @@ Revitail comes with all of it wired up and passing, on React, Vite and Tailwind 
 
 Start fresh. Revitalize your next React project.
 
+## Quick start
+
+With Node.js 24.21.0:
+
+```bash
+git clone https://github.com/marcop135/revitail.git my-app
+cd my-app
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite, usually `http://localhost:5173`.
+
 [Check the website](https://vitereact.marcopontili.com) · [Read the docs](./docs/README.md)
 
 ## What you get
@@ -37,18 +50,6 @@ Start fresh. Revitalize your next React project.
 - GitHub Actions for CI, tagged releases and Dependabot auto-merge
 - `@/` import alias and `.env.example`
 - Light and dark theme from CSS variables
-
-## Quick start
-
-Use Node.js 24.21.0 for development.
-
-```bash
-git clone https://github.com/marcop135/revitail.git my-app
-cd my-app && npm install
-npm run dev
-```
-
-The dev server runs at `http://localhost:5173`.
 
 ## Docs
 

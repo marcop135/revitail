@@ -7,12 +7,11 @@ Use Node.js 24.21.0.
 ```bash
 git clone https://github.com/marcop135/revitail.git my-app
 cd my-app
-rm -rf .git && git init
-npm install
+npm ci
 npm run dev
 ```
 
-`rm -rf .git && git init` drops this repo's history so your project starts at its own first commit. The dev server opens on `http://localhost:5173`.
+Open the URL Vite prints, usually `http://localhost:5173`. To start a project without Revitail's Git history, download the source archive instead of cloning.
 
 ## Rename the project
 

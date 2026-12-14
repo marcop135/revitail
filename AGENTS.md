@@ -37,7 +37,6 @@ Do not re-scope `release:check` to the full tree. A dev-only advisory with no pu
 - Attribute commits or PRs to an agent: no agent co-author trailers, no generated-with footers.
 - Add inline `<script>` to `index.html`; the CSP is `script-src 'self' self-hosted Matomo`.
 
-## Grok Build
+## Grok Build and Cursor
 
-- Headless: `grok -p "<prompt>"` from the repo root; this file loads automatically.
-- Model and effort come from the user's Grok config; do not pin them here.
+From the repository root, run `grok -p "<prompt>"` for Grok Build or `agent -p "<prompt>"` for Cursor. Both read `AGENTS.md`. Use the model and permissions configured in the client.
