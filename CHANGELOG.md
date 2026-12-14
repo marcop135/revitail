@@ -9,13 +9,13 @@
 
 ### Fixed
 
-- Keep Git history intact when following the setup guide.
+- Keep Git history intact when following the setup guide ([#336](https://github.com/marcop135/revitail/pull/336), [#335](https://github.com/marcop135/revitail/issues/335)).
 
 ### Changed
 
-- Update Vite to 8.4.3 and its ESLint and Stylelint plugins to 5.3.2 and 6.4.1.
-- Move the quick start above the feature list and use `npm ci` for reproducible installs.
-- Show how to run Grok Build and Cursor from the project root.
+- Update Vite to 8.4.3 and its ESLint and Stylelint plugins to 5.3.2 and 6.4.1 ([#337](https://github.com/marcop135/revitail/pull/337)).
+- Move the quick start above the feature list and use `npm ci` for reproducible installs ([#336](https://github.com/marcop135/revitail/pull/336), [#335](https://github.com/marcop135/revitail/issues/335)).
+- Show how to run Grok Build and Cursor from the project root ([#336](https://github.com/marcop135/revitail/pull/336), [#335](https://github.com/marcop135/revitail/issues/335)).
 
 ## [1.15.4] - 2026-12-11
 
