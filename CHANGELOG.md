@@ -5,6 +5,12 @@
 - **Length:** Keep each bullet on one line, max 120 characters (link URLs do not count toward the cap, only the visible text does).
 - **Links:** Add inline markdown links for related PRs, docs, and external references when they help the reader.
 
+## [1.15.7] - 2026-12-21
+
+### Changed
+
+- Update Vite to 8.4.5, lint-staged to 17.7.1, and `@types/react` to 19.3.4 ([#341](https://github.com/marcop135/revitail/pull/341)).
+
 ## [1.15.6] - 2026-12-17
 
 ### Changed
