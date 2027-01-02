@@ -56,7 +56,7 @@
     "tailwindcss": "^4.3.3",
     "vite": "^8.4.6",
     "vite-plugin-eslint2": "^5.3.0",
-    "vite-plugin-stylelint": "^6.4.0",
+    "vite-plugin-stylelint": "^7.1.0",
     "vitest": "^5.1.0"
   },
   "overrides": {
