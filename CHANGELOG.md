@@ -5,6 +5,17 @@
 - **Length:** Keep each bullet on one line, max 120 characters (link URLs do not count toward the cap, only the visible text does).
 - **Links:** Add inline markdown links for related PRs, docs, and external references when they help the reader.
 
+## [1.15.8] - 2027-01-02
+
+### Changed
+
+- Update Vite to 8.4.6, the React plugin to 6.4.0 and Playwright to 1.66.1 ([#354](https://github.com/marcop135/revitail/issues/354)).
+- Update the setup-node, release and pull request actions ([#354](https://github.com/marcop135/revitail/issues/354)).
+
+### Security
+
+- Update js-yaml, minimatch and glob in the lint tools to clear audit advisories ([#354](https://github.com/marcop135/revitail/issues/354)).
+
 ## [1.15.7] - 2026-12-21
 
 ### Changed
